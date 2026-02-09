@@ -77,10 +77,4 @@ python3 -m pylint src/convert_numbers.py
 python3 -m pylint src/word_count.py
 ```
 
-O los tres a la vez:
-
-```bash
-python3 -m pylint src/
-```
-
 La configuración del proyecto está en `.pylintrc` (por ejemplo, longitud máxima de línea 88).
