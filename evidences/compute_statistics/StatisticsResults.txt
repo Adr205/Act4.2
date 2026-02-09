@@ -1,0 +1,8 @@
+--- Resultados ---
+  Media:              5.7537
+  Mediana:            4.2500
+  Moda:               8.00
+  Desv. estándar:     5.3428
+  Varianza:           28.5457
+--------------------
+  Tiempo ejecución:   0.0001 s
